@@ -255,6 +255,8 @@ def createHeader(section, lang):
         '<html lang="%s">\n'
         '<head>\n<meta charset="utf-8">\n'
         '<meta name="viewport" content="width=device-width, initial-scale=1.0">\n'
+        '<meta name="color-scheme" content="dark">\n'
+        '<style>html{background:#111}</style>\n'
         '<meta name="description" content="%s">\n'
         '<title>%s</title><link rel="shortcut icon" href="/favicon.png" type="image/png">\n'
         + alternateLinks(section) +
