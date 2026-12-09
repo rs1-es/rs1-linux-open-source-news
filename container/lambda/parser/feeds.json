@@ -38,7 +38,8 @@
         {"url": "https://opensource.org/feed/", "name": "Open Source Initiative", "home": "https://opensource.org/"},
         {"url": "https://www.kali.org/rss.xml", "name": "Kali Linux", "home": "https://www.kali.org/blog/"},
         {"url": "https://tails.net/news/index.en.rss", "name": "Tails", "home": "https://tails.net/news/"},
-        {"url": "https://www.gentoo.org/feeds/news.xml", "name": "Gentoo News", "home": "https://www.gentoo.org/news/"}
+        {"url": "https://www.gentoo.org/feeds/news.xml", "name": "Gentoo News", "home": "https://www.gentoo.org/news/"},
+        {"url": "https://linuxundich.de/en/feed/", "name": "Linux und Ich", "home": "https://linuxundich.de/en/"}
       ],
       "videos": [
         {"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCVls1GmFKf6WlTraIb_IaJg", "name": "DistroTube", "home": "https://distro.tube/"},
@@ -133,7 +134,8 @@
         {"url": "https://www.computerbase.de/thema/linux/index.atom", "name": "ComputerBase", "home": "https://www.computerbase.de/thema/linux/"},
         {"url": "https://holarse.de/rss.xml", "name": "HOLARSE", "home": "https://holarse.de/"},
         {"url": "https://www.heise.de/thema/Open-Source.xml", "name": "Heise Open Source", "home": "https://www.heise.de/thema/Open-Source"},
-        {"url": "https://rss.golem.de/rss.php?tp=oss&feed=RSS2.0", "name": "Golem Open Source", "home": "https://www.golem.de/"}
+        {"url": "https://rss.golem.de/rss.php?tp=oss&feed=RSS2.0", "name": "Golem Open Source", "home": "https://www.golem.de/"},
+        {"url": "https://linuxundich.de/feed/", "name": "Linux und Ich", "home": "https://linuxundich.de/"}
       ],
       "videos": [
         {"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHZyqB9qHGGGw5QeRVEbQDg", "name": "Linux Guides DE", "home": "https://www.youtube.com/channel/UCHZyqB9qHGGGw5QeRVEbQDg/videos"},
