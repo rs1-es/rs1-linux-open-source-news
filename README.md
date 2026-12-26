@@ -28,7 +28,7 @@ Run `container/deploy.sh`: it installs the dependencies, builds `function.zip`, 
 
 ### Releases
 
-The `releases` section of each language holds release/tag feeds of projects (GitHub, GitLab, Codeberg...). Entries are shown as "Name version" and pre-releases (rc, alpha, beta, nightly...) are dropped. An optional `"exclude"` regular expression discards other entries by title or tag.
+The `releases` section of each language holds release/tag feeds of projects (GitHub, GitLab, Codeberg...). Entries are shown as "Name version" and pre-releases (rc, alpha, beta, nightly...) are dropped. An optional `"exclude"` regular expression discards other entries by title or tag, and `"excludeBody"` by the text of the release notes.
 
 ### Contribute
 

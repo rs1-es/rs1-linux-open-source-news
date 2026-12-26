@@ -185,7 +185,12 @@
         {"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCFnFYB2mWAdVwA7Q94AaLPA", "name": "Linux en Casa", "home": "https://www.youtube.com/@LinuxenCasa/videos"},
         {"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCta4Iy4TzMx8Xo0pwpkbWgg", "name": "PatoJAD", "home": "https://www.youtube.com/@PatoJAD/videos"}
       ],
-      "releases": [],
+      "releases": [
+        {"url": "https://github.com/NeoRazorX/facturascripts/releases.atom", "name": "FacturaScripts", "home": "https://github.com/NeoRazorX/facturascripts", "excludeBody": "versión\\s+beta"},
+        {"url": "https://github.com/thegreenter/greenter/releases.atom", "name": "greenter", "home": "https://github.com/thegreenter/greenter"},
+        {"url": "https://github.com/ctt-gob-es/clienteafirma/releases.atom", "name": "Autofirma", "home": "https://github.com/ctt-gob-es/clienteafirma", "exclude": "^OT_"},
+        {"url": "https://github.com/mdiago/VeriFactu/releases.atom", "name": "VeriFactu", "home": "https://github.com/mdiago/VeriFactu"}
+      ],
       "more": [
         {"url": "https://www.ochobitshacenunbyte.com/feed/", "name": "ochobitshacenunbyte", "home": "https://www.ochobitshacenunbyte.com/"},
         {"url": "https://ugeek.github.io/feed.xml", "name": "Blog Podcast uGeek", "home": "https://ugeek.github.io/"},
@@ -244,7 +249,11 @@
         {"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCs_AZuYXi6NA9tkdbhjItHQ", "name": "xavki", "home": "https://www.youtube.com/channel/UCs_AZuYXi6NA9tkdbhjItHQ/videos"},
         {"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCq6OWb0pyhv5qPtCINJgdxA", "name": "LinuxInFrench", "home": "https://www.youtube.com/channel/UCq6OWb0pyhv5qPtCINJgdxA/videos"}
       ],
-      "releases": [],
+      "releases": [
+        {"url": "https://github.com/GouvernementFR/dsfr/releases.atom", "name": "DSFR", "home": "https://github.com/GouvernementFR/dsfr"},
+        {"url": "https://github.com/YesWiki/yeswiki/releases.atom", "name": "YesWiki", "home": "https://github.com/YesWiki/yeswiki"},
+        {"url": "https://github.com/PnX-SI/GeoNature/releases.atom", "name": "GeoNature", "home": "https://github.com/PnX-SI/GeoNature"}
+      ],
       "more": [
         {"url": "https://www.numetopia.fr/feed/", "name": "Numétopia", "home": "https://www.numetopia.fr/"}
       ]

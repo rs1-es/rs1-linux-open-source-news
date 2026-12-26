@@ -15,6 +15,9 @@ with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "feeds.json")
     strings = json.load(f)
 # Feeds de releases: {url: patrón de entradas a descartar (o None)}
 RELEASE_EXCLUDE = {x["url"]: x.get("exclude") for _lang in strings.values() for x in _lang["entries"]["releases"]}
+# Para los proyectos que sólo indican en el texto de la nota que es preliminar
+RELEASE_EXCLUDE_BODY = {x["url"]: x["excludeBody"] for _lang in strings.values()
+                        for x in _lang["entries"]["releases"] if "excludeBody" in x}
 # Cada feed pasa a tupla (url, nombre, web)
 for _lang in strings.values():
     for _section, _feeds in _lang["entries"].items():
@@ -103,6 +106,10 @@ def parseFeed(url, author, homeURL):
         if dt is None:
             undated += 1
             continue
+        if url in RELEASE_EXCLUDE_BODY:
+            body = re.sub(r"<[^>]+>", " ", entry.get("summary", ""))
+            if re.search(RELEASE_EXCLUDE_BODY[url], body, re.I):
+                continue
         title = entry.title
         if url in RELEASE_EXCLUDE:
             title = releaseTitle(title, entry.link, author, RELEASE_EXCLUDE[url])
