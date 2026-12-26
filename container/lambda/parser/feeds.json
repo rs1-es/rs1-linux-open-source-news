@@ -212,7 +212,7 @@
     {"url": "https://github.com/PipeWire/pipewire/releases.atom", "name": "PipeWire", "home": "https://github.com/PipeWire/pipewire"},
     {"url": "https://gitlab.freedesktop.org/wayland/wayland/-/tags?format=atom", "name": "Wayland", "home": "https://gitlab.freedesktop.org/wayland/wayland", "exclude": "\\.9\\d$"},
     {"url": "https://gitlab.gnome.org/GNOME/gnome-shell/-/tags?format=atom", "name": "GNOME Shell", "home": "https://gitlab.gnome.org/GNOME/gnome-shell"},
-    {"url": "https://invent.kde.org/plasma/plasma-desktop/-/tags?format=atom", "name": "KDE Plasma", "home": "https://invent.kde.org/plasma/plasma-desktop"},
+    {"url": "https://github.com/KDE/plasma-desktop/tags.atom", "name": "KDE Plasma", "home": "https://invent.kde.org/plasma/plasma-desktop"},
     {"url": "https://github.com/hyprwm/Hyprland/releases.atom", "name": "Hyprland", "home": "https://github.com/hyprwm/Hyprland"},
     {"url": "https://github.com/swaywm/sway/releases.atom", "name": "Sway", "home": "https://github.com/swaywm/sway"},
     {"url": "https://gitlab.winehq.org/wine/wine/-/tags?format=atom", "name": "Wine", "home": "https://gitlab.winehq.org/wine/wine"},
