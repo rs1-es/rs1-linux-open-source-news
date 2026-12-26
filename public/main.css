@@ -176,8 +176,8 @@ li {
 
 .topic-bar {
   grid-template-columns: repeat(5, auto);
-  width: 360px;
-  max-width: 100%;
+  width: 100%;
+  max-width: 360px;
 }
 
 .post-list {
@@ -221,4 +221,14 @@ footer {
 footer p {
   color: #CCC;
   margin: 0.3em 0;
+}
+
+/* Pantallas estrechas: la barra de secciones debe caber en una fila */
+@media screen and (max-width: 399px) {
+  .topic-bar-item {
+    font-size: 0.9em;
+  }
+  .topic-bar-title {
+    font-size: 0.85em;
+  }
 }
