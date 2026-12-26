@@ -18,18 +18,16 @@ END = "<!-- FEEDS:END -->"
 def feedList():
     with open(FEEDS, encoding="utf-8") as f:
         languages = json.load(f)
-    releases = languages.pop("releases")
-    groups = [(lang["langFull"], [feed for section in lang["entries"].values() for feed in section])
-              for lang in languages.values()]
     blocks = []
-    for title, feeds in groups + [("Releases", releases)]:
+    for lang in languages.values():
+        feeds = [feed for section in lang["entries"].values() for feed in section]
         if not feeds:
             continue
         items = "".join(
             '<li>%s: <a href="%s">%s</a></li>\n' % (html.escape(f["name"]), html.escape(f["url"], quote=True), html.escape(f["url"]))
             for f in sorted(feeds, key=lambda f: f["name"].lower())
         )
-        blocks.append("<p><strong>%s</strong></p>\n<ul>\n%s</ul>\n" % (html.escape(title), items))
+        blocks.append("<p><strong>%s</strong></p>\n<ul>\n%s</ul>\n" % (html.escape(lang["langFull"]), items))
     return "<p>Feeds used:</p>\n" + "\n".join(blocks)
 
 

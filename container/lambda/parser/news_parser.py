@@ -13,12 +13,8 @@ from concurrent.futures import ThreadPoolExecutor
 
 with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "feeds.json"), encoding="utf-8") as f:
     strings = json.load(f)
-# La lista de releases está una sola vez en feeds.json y se publica en todos los idiomas
-_releases = strings.pop("releases")
-# {url: patrón de entradas a descartar (o None)}
-RELEASE_EXCLUDE = {x["url"]: x.get("exclude") for x in _releases}
-for _lang in strings.values():
-    _lang["entries"]["releases"] = _releases
+# Feeds de releases: {url: patrón de entradas a descartar (o None)}
+RELEASE_EXCLUDE = {x["url"]: x.get("exclude") for _lang in strings.values() for x in _lang["entries"]["releases"]}
 # Cada feed pasa a tupla (url, nombre, web)
 for _lang in strings.values():
     for _section, _feeds in _lang["entries"].items():
@@ -161,7 +157,7 @@ def fetchAll():
     """Descarga todos los feeds de todos los idiomas a la vez. Devuelve {url: entradas}.
 
     Si un feed no devuelve nada se usan sus últimas entradas buenas, si no son demasiado antiguas."""
-    # Sin repetidos: las releases son comunes a todos los idiomas
+    # Sin repetidos: un feed puede estar en varios idiomas
     feeds = list({f[0]: f for lang in LANGUAGES for section in SECTIONS for f in strings[lang]["entries"][section]}.values())
     with ThreadPoolExecutor(max_workers=16) as pool:
         results = {f[0]: entries for f, entries in zip(feeds, pool.map(parseFeedSafe, feeds))}

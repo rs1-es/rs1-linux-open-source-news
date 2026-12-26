@@ -7,7 +7,7 @@ This is the source code of https://news.rs1.es. A Python script parses feeds (RS
 ### Layout
 
 - `container/lambda/parser/news_parser.py`: feed download and HTML generation.
-- `container/lambda/parser/feeds.json`: feeds per language and section (`news`, `videos`, `more`), plus a top-level `releases` list shared by all languages.
+- `container/lambda/parser/feeds.json`: feeds per language and section (`news`, `videos`, `releases`, `more`).
 - `container/lambda/parser/requirements.txt`: pinned dependencies.
 - `container/lambda/parser/index.py`: Lambda handler.
 - `container/deploy.sh`: builds the zip package and deploys it.
@@ -28,7 +28,7 @@ Run `container/deploy.sh`: it installs the dependencies, builds `function.zip`, 
 
 ### Releases
 
-The `releases` list holds release/tag feeds of projects (GitHub, GitLab, Codeberg...). Entries are shown as "Name version" and pre-releases (rc, alpha, beta, nightly...) are dropped. An optional `"exclude"` regular expression discards other entries by title or tag.
+The `releases` section of each language holds release/tag feeds of projects (GitHub, GitLab, Codeberg...). Entries are shown as "Name version" and pre-releases (rc, alpha, beta, nightly...) are dropped. An optional `"exclude"` regular expression discards other entries by title or tag.
 
 ### Contribute
 
