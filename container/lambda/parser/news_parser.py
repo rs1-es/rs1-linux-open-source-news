@@ -286,7 +286,7 @@ def createHeader(section, lang):
         '<meta name="description" content="%s">\n'
         '<title>%s</title><link rel="shortcut icon" href="/favicon.png" type="image/png">\n'
         + alternateLinks(section) +
-        '<link rel="stylesheet" href="/main.min.css?v=2">\n</head>\n'
+        '<link rel="stylesheet" href="/main.min.css?v=3">\n</head>\n'
         '<body>\n<div class="topbar">\n<div class="main-title">\n<a href="/"><h1>%s</h1></a>\n</div>\n'
         '<div class="topbar-links"><div class="topbar-link-item"><a href="/about.html">About</a>\n</div>\n</div>\n</div>\n'
     ) % (strings[lang]["lang"], strings[lang]["websiteDesc"], pageTitle(section, lang), SITE_NAME)
