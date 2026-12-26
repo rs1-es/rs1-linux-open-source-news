@@ -3,6 +3,7 @@ public/es/**
 public/fr/**
 public/more/**
 public/pt/**
+public/releases/**
 public/videos/**
 public/index.html
 container/.serverless/

@@ -5,6 +5,7 @@ import html
 import json
 import math
 import os
+import re
 import time
 import pytz
 import func_timeout
@@ -12,6 +13,12 @@ from concurrent.futures import ThreadPoolExecutor
 
 with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "feeds.json"), encoding="utf-8") as f:
     strings = json.load(f)
+# La lista de releases está una sola vez en feeds.json y se publica en todos los idiomas
+_releases = strings.pop("releases")
+# {url: patrón de entradas a descartar (o None)}
+RELEASE_EXCLUDE = {x["url"]: x.get("exclude") for x in _releases}
+for _lang in strings.values():
+    _lang["entries"]["releases"] = _releases
 # Cada feed pasa a tupla (url, nombre, web)
 for _lang in strings.values():
     for _section, _feeds in _lang["entries"].items():
@@ -28,6 +35,9 @@ MIN_PER_SOURCE = 5  # tope mínimo por fuente, aunque haya muchas
 CACHE_KEY = "cache/feeds.json"
 CACHE_MAX_AGE = 7 * 24 * 3600  # segundos; pasado ese tiempo se descartan las entradas guardadas
 CACHE_MAX_ENTRIES = 50  # entradas más recientes que se guardan por feed
+# Versiones preliminares, que no se publican en releases
+PRERELEASE = re.compile(r"(?<![a-z])(rc|alpha|beta|pre|preview|nightly|dev|snapshot)(?![a-z])|\d(a|b|rc)\d", re.I)
+VERSION = re.compile(r"\d+(?:[._-]\d+)*[a-z]?(?![a-z0-9])", re.I)
 WORK_DIR = OUTPUT_DIR or "/tmp"
 
 SITE_NAME = "RS1 Linux & Open Source News"
@@ -42,6 +52,7 @@ LANGUAGES_HIDDEN = LANGUAGES[3:]
 SECTIONS = {
     "news":   {"dir": "",        "label": "NEWS",   "title": None},
     "videos": {"dir": "videos/", "label": "VIDEOS", "title": "Videos"},
+    "releases": {"dir": "releases/", "label": "RELEASES", "title": "Releases"},
     "more":   {"dir": "more/",   "label": "MORE",   "title": "More"},
 }
 
@@ -71,6 +82,19 @@ def entryDate(entry, author):
             return datetime.datetime(*parsed[:6], tzinfo=datetime.timezone.utc)
     return None
 
+def releaseTitle(title, link, project, exclude):
+    """"Proyecto versión" para una release, o None si es preliminar o está excluida.
+
+    La versión sale de la etiqueta (final del enlace): los títulos de cada forja son muy dispares."""
+    tag = link.rstrip("/").rsplit("/", 1)[-1]
+    for text in (title, tag):
+        if PRERELEASE.search(text) or (exclude and re.search(exclude, text, re.I)):
+            return None
+    version = VERSION.search(tag)
+    if version:
+        return "%s %s" % (project, version.group().replace("_", "."))
+    return "%s %s" % (project, title)  # p. ej. kernel.org, cuyo enlace no lleva la versión
+
 def parseFeed(url, author, homeURL):
     entries = []
     d = feedparser.parse(url)
@@ -83,7 +107,12 @@ def parseFeed(url, author, homeURL):
         if dt is None:
             undated += 1
             continue
-        entries.append([entry.title, entry.link, dt.isoformat(), author, homeURL, dt.timestamp()])
+        title = entry.title
+        if url in RELEASE_EXCLUDE:
+            title = releaseTitle(title, entry.link, author, RELEASE_EXCLUDE[url])
+            if title is None:
+                continue
+        entries.append([title, entry.link, dt.isoformat(), author, homeURL, dt.timestamp()])
     if undated:
         print("%s: %d of %d entries without date" % (author, undated, len(d.entries)))
     return entries
@@ -132,7 +161,8 @@ def fetchAll():
     """Descarga todos los feeds de todos los idiomas a la vez. Devuelve {url: entradas}.
 
     Si un feed no devuelve nada se usan sus últimas entradas buenas, si no son demasiado antiguas."""
-    feeds = [f for lang in LANGUAGES for section in SECTIONS for f in strings[lang]["entries"][section]]
+    # Sin repetidos: las releases son comunes a todos los idiomas
+    feeds = list({f[0]: f for lang in LANGUAGES for section in SECTIONS for f in strings[lang]["entries"][section]}.values())
     with ThreadPoolExecutor(max_workers=16) as pool:
         results = {f[0]: entries for f, entries in zip(feeds, pool.map(parseFeedSafe, feeds))}
 

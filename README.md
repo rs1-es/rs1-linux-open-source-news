@@ -2,12 +2,12 @@
 
 Javascript-free Linux/open source news aggregator.
 
-This is the source code of https://news.rs1.es. A Python script parses feeds (RSS/Atom/RDF), joins them, sorts them by date and generates one static page per language and section (news, videos, more). The last good entries of every feed are cached (`cache/feeds.json`, up to 7 days), so a feed that is temporarily down doesn't disappear from the pages. It runs as an AWS Lambda function (zip package, Python 3.12) that uploads the pages to the S3 bucket serving the site.
+This is the source code of https://news.rs1.es. A Python script parses feeds (RSS/Atom/RDF), joins them, sorts them by date and generates one static page per language and section (news, videos, releases, more). The last good entries of every feed are cached (`cache/feeds.json`, up to 7 days), so a feed that is temporarily down doesn't disappear from the pages. It runs as an AWS Lambda function (zip package, Python 3.12) that uploads the pages to the S3 bucket serving the site.
 
 ### Layout
 
 - `container/lambda/parser/news_parser.py`: feed download and HTML generation.
-- `container/lambda/parser/feeds.json`: feeds per language and section (`news`, `videos`, `more`).
+- `container/lambda/parser/feeds.json`: feeds per language and section (`news`, `videos`, `more`), plus a top-level `releases` list shared by all languages.
 - `container/lambda/parser/requirements.txt`: pinned dependencies.
 - `container/lambda/parser/index.py`: Lambda handler.
 - `container/deploy.sh`: builds the zip package and deploys it.
@@ -25,6 +25,10 @@ OUTPUT_DIR=../../../out python news_parser.py
 ### Deploy
 
 Run `container/deploy.sh`: it installs the dependencies, builds `function.zip`, creates the IAM role and the Lambda function if they don't exist (or updates their code and configuration), regenerates the feed list of `public/about.html` from `feeds.json` (`container/build_about.py`) and syncs `public/` to S3. Use `--no-deploy` to only build the zip. Requires the AWS CLI with a valid session. The schedule trigger is configured in the AWS console and must point to the function `news-rs1-es-parser`.
+
+### Releases
+
+The `releases` list holds release/tag feeds of projects (GitHub, GitLab, Codeberg...). Entries are shown as "Name version" and pre-releases (rc, alpha, beta, nightly...) are dropped. An optional `"exclude"` regular expression discards other entries by title or tag.
 
 ### Contribute
 

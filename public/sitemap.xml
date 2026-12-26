@@ -10,6 +10,9 @@
 <loc>https://news.rs1.es/more/</loc>
 </url>
 <url>
+<loc>https://news.rs1.es/releases/</loc>
+</url>
+<url>
 <loc>https://news.rs1.es/about.html</loc>
 </url>
 <url>
@@ -22,6 +25,9 @@
 <loc>https://news.rs1.es/es/more/</loc>
 </url>
 <url>
+<loc>https://news.rs1.es/es/releases/</loc>
+</url>
+<url>
 <loc>https://news.rs1.es/de/</loc>
 </url>
 <url>
@@ -29,6 +35,9 @@
 </url>
 <url>
 <loc>https://news.rs1.es/de/more/</loc>
+</url>
+<url>
+<loc>https://news.rs1.es/de/releases/</loc>
 </url>
 <url>
 <loc>https://news.rs1.es/fr/</loc>
@@ -40,6 +49,9 @@
 <loc>https://news.rs1.es/fr/more/</loc>
 </url>
 <url>
+<loc>https://news.rs1.es/fr/releases/</loc>
+</url>
+<url>
 <loc>https://news.rs1.es/pt/</loc>
 </url>
 <url>
@@ -49,6 +61,9 @@
 <loc>https://news.rs1.es/pt/more/</loc>
 </url>
 <url>
+<loc>https://news.rs1.es/pt/releases/</loc>
+</url>
+<url>
 <loc>https://news.rs1.es/jp/</loc>
 </url>
 <url>
@@ -56,5 +71,8 @@
 </url>
 <url>
 <loc>https://news.rs1.es/jp/more/</loc>
+</url>
+<url>
+<loc>https://news.rs1.es/jp/releases/</loc>
 </url>
 </urlset>

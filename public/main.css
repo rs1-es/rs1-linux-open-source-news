@@ -175,8 +175,9 @@ li {
 
 
 .topic-bar {
-  grid-template-columns: repeat(4, auto);
-  width: 270px;
+  grid-template-columns: repeat(5, auto);
+  width: 360px;
+  max-width: 100%;
 }
 
 .post-list {
