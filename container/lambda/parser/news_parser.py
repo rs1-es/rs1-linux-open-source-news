@@ -33,7 +33,7 @@ CACHE_MAX_AGE = 7 * 24 * 3600  # segundos; pasado ese tiempo se descartan las en
 CACHE_MAX_ENTRIES = 50  # entradas más recientes que se guardan por feed
 # Versiones preliminares, que no se publican en releases
 PRERELEASE = re.compile(r"(?<![a-z])(rc|alpha|beta|pre|preview|nightly|dev|snapshot)(?![a-z])|\d(a|b|rc)\d", re.I)
-VERSION = re.compile(r"\d+(?:[._-]\d+)*[a-z]?(?![a-z0-9])", re.I)
+VERSION = re.compile(r"\d+(?:[._-]\d+)*(?:-p\d+)?[a-z]?(?![a-z0-9])", re.I)
 WORK_DIR = OUTPUT_DIR or "/tmp"
 
 SITE_NAME = "RS1 Linux & Open Source News"

@@ -219,7 +219,9 @@
         {"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHZyqB9qHGGGw5QeRVEbQDg", "name": "Linux Guides DE", "home": "https://www.youtube.com/channel/UCHZyqB9qHGGGw5QeRVEbQDg/videos"},
         {"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbvvtG9I_hrfSqT9PfXFXtw", "name": "MichlFranken", "home": "https://www.youtube.com/@MichlFranken/videos"}
       ],
-      "releases": [],
+      "releases": [
+        {"url": "https://github.com/mediathekview/MediathekView/releases.atom", "name": "MediathekView", "home": "https://github.com/mediathekview/MediathekView"}
+      ],
       "more": [
         {"url": "https://linux-content.org/feed/", "name": "Linux Content", "home": "https://linux-content.org/"},
         {"url": "https://netzpalaver.de/feed/", "name": "Netzpalaver", "home": "https://netzpalaver.de/"},
@@ -263,7 +265,9 @@
         {"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCEf5U1dB5a2e2S-XUlnhxSA", "name": "Diolinux (Videos)", "home": "https://www.youtube.com/@Diolinux/videos"},
         {"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC-As6gR1nl8nxcyJck20u3w", "name": "Zer01TI", "home": "https://www.youtube.com/@Zer01TI/videos"}
       ],
-      "releases": [],
+      "releases": [
+        {"url": "https://github.com/portabilis/i-educar/releases.atom", "name": "i-Educar", "home": "https://github.com/portabilis/i-educar"}
+      ],
       "more": [
         {"url": "https://diolinux.com.br/feed", "name": "Diolinux", "home": "https://diolinux.com.br/"},
         {"url": "https://www.edivaldobrito.com.br/feed/", "name": "Blog do Edivaldo", "home": "https://www.edivaldobrito.com.br/"}
@@ -280,7 +284,11 @@
         {"url": "https://www.publickey1.jp/atom.xml", "name": "Publickey", "home": "https://www.publickey1.jp/"}
       ],
       "videos": [],
-      "releases": [],
+      "releases": [
+        {"url": "https://github.com/misskey-dev/misskey/releases.atom", "name": "Misskey", "home": "https://github.com/misskey-dev/misskey"},
+        {"url": "https://github.com/VOICEVOX/voicevox/releases.atom", "name": "VOICEVOX", "home": "https://github.com/VOICEVOX/voicevox"},
+        {"url": "https://github.com/EC-CUBE/ec-cube/releases.atom", "name": "EC-CUBE", "home": "https://github.com/EC-CUBE/ec-cube", "exclude": "^co(/|%2F)"}
+      ],
       "more": [
         {"url": "https://zenn.dev/topics/linux/feed", "name": "Zenn (Linux)", "home": "https://zenn.dev/topics/linux"},
         {"url": "https://qiita.com/tags/linux/feed", "name": "Qiita (Linux)", "home": "https://qiita.com/tags/linux"}
