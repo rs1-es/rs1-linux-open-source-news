@@ -183,7 +183,11 @@
         {"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6ImDlcMZukA-pqtIaXqbdA", "name": "Cumpi Linux", "home": "https://cumpi.ga/"},
         {"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCl8XUDjAOLc7GNKcDp9Nepg", "name": "Locos por Linux", "home": "https://www.youtube.com/@LocosporLinux/videos"},
         {"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCFnFYB2mWAdVwA7Q94AaLPA", "name": "Linux en Casa", "home": "https://www.youtube.com/@LinuxenCasa/videos"},
-        {"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCta4Iy4TzMx8Xo0pwpkbWgg", "name": "PatoJAD", "home": "https://www.youtube.com/@PatoJAD/videos"}
+        {"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCta4Iy4TzMx8Xo0pwpkbWgg", "name": "PatoJAD", "home": "https://www.youtube.com/@PatoJAD/videos"},
+        {"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCq1jZXZJ3ULECQ9CntnNXhA", "name": "Salmorejo Geek", "home": "https://www.youtube.com/channel/UCq1jZXZJ3ULECQ9CntnNXhA"},
+        {"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP8dTCaLNJFxfklb_GNqe6A", "name": "Atareao (Videos)", "home": "https://www.youtube.com/channel/UCP8dTCaLNJFxfklb_GNqe6A"},
+        {"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCa-lsDvCuyK6ZmkRLDlnzsg", "name": "LinuxChad", "home": "https://www.youtube.com/channel/UCa-lsDvCuyK6ZmkRLDlnzsg"},
+        {"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCmL1U5QWk_p8xbakcqZM9_A", "name": "Mati Dev", "home": "https://www.youtube.com/channel/UCmL1U5QWk_p8xbakcqZM9_A"}
       ],
       "releases": [
         {"url": "https://github.com/NeoRazorX/facturascripts/releases.atom", "name": "FacturaScripts", "home": "https://github.com/NeoRazorX/facturascripts", "excludeBody": "versión\\s+beta"},
@@ -222,7 +226,8 @@
       ],
       "videos": [
         {"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHZyqB9qHGGGw5QeRVEbQDg", "name": "Linux Guides DE", "home": "https://www.youtube.com/channel/UCHZyqB9qHGGGw5QeRVEbQDg/videos"},
-        {"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbvvtG9I_hrfSqT9PfXFXtw", "name": "MichlFranken", "home": "https://www.youtube.com/@MichlFranken/videos"}
+        {"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbvvtG9I_hrfSqT9PfXFXtw", "name": "MichlFranken", "home": "https://www.youtube.com/@MichlFranken/videos"},
+        {"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCCXFKQimXJEC-E2evTDwT9g", "name": "Tuhl Teim DE", "home": "https://www.youtube.com/channel/UCCXFKQimXJEC-E2evTDwT9g"}
       ],
       "releases": [
         {"url": "https://github.com/mediathekview/MediathekView/releases.atom", "name": "MediathekView", "home": "https://github.com/mediathekview/MediathekView"}
@@ -247,7 +252,10 @@
       ],
       "videos": [
         {"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCs_AZuYXi6NA9tkdbhjItHQ", "name": "xavki", "home": "https://www.youtube.com/channel/UCs_AZuYXi6NA9tkdbhjItHQ/videos"},
-        {"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCq6OWb0pyhv5qPtCINJgdxA", "name": "LinuxInFrench", "home": "https://www.youtube.com/channel/UCq6OWb0pyhv5qPtCINJgdxA/videos"}
+        {"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCq6OWb0pyhv5qPtCINJgdxA", "name": "LinuxInFrench", "home": "https://www.youtube.com/channel/UCq6OWb0pyhv5qPtCINJgdxA/videos"},
+        {"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCDKPGD9T00eS_l--D_DRTUQ", "name": "Adrien Linuxtricks", "home": "https://www.youtube.com/channel/UCDKPGD9T00eS_l--D_DRTUQ"},
+        {"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UClUdVl3IaDgpIX2fXudA39Q", "name": "Linux pas à pas", "home": "https://www.youtube.com/channel/UClUdVl3IaDgpIX2fXudA39Q"},
+        {"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCxvrOIPndKDKbTrB356xOqA", "name": "MonBureauLinux", "home": "https://www.youtube.com/channel/UCxvrOIPndKDKbTrB356xOqA"}
       ],
       "releases": [
         {"url": "https://github.com/GouvernementFR/dsfr/releases.atom", "name": "DSFR", "home": "https://github.com/GouvernementFR/dsfr"},
@@ -272,7 +280,9 @@
       ],
       "videos": [
         {"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCEf5U1dB5a2e2S-XUlnhxSA", "name": "Diolinux (Videos)", "home": "https://www.youtube.com/@Diolinux/videos"},
-        {"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC-As6gR1nl8nxcyJck20u3w", "name": "Zer01TI", "home": "https://www.youtube.com/@Zer01TI/videos"}
+        {"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC-As6gR1nl8nxcyJck20u3w", "name": "Zer01TI", "home": "https://www.youtube.com/@Zer01TI/videos"},
+        {"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0seCZdnZZByQZP1Lx8oL2A", "name": "Rikerlinux", "home": "https://www.youtube.com/channel/UC0seCZdnZZByQZP1Lx8oL2A"},
+        {"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCx397i4xdM46kAHrQlkZ4-g", "name": "jaucity", "home": "https://www.youtube.com/channel/UCx397i4xdM46kAHrQlkZ4-g"}
       ],
       "releases": [
         {"url": "https://github.com/portabilis/i-educar/releases.atom", "name": "i-Educar", "home": "https://github.com/portabilis/i-educar"}
@@ -292,7 +302,11 @@
         {"url": "https://joho-todai.com/pinterest-rss/", "name": "Joho no Todai", "home": "https://joho-todai.com/"},
         {"url": "https://www.publickey1.jp/atom.xml", "name": "Publickey", "home": "https://www.publickey1.jp/"}
       ],
-      "videos": [],
+      "videos": [
+        {"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCkUb0izBU8nDzvmly_gpqvw", "name": "Linux「使ってみた」", "home": "https://www.youtube.com/channel/UCkUb0izBU8nDzvmly_gpqvw"},
+        {"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8EJY6pwIKp2rN-E6RSMaRA", "name": "PC-FREEDOM", "home": "https://www.youtube.com/channel/UC8EJY6pwIKp2rN-E6RSMaRA"},
+        {"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCEAd6ykNj20HYyxT8qHpc6Q", "name": "Distroナナッキー", "home": "https://www.youtube.com/channel/UCEAd6ykNj20HYyxT8qHpc6Q"}
+      ],
       "releases": [
         {"url": "https://github.com/misskey-dev/misskey/releases.atom", "name": "Misskey", "home": "https://github.com/misskey-dev/misskey"},
         {"url": "https://github.com/VOICEVOX/voicevox/releases.atom", "name": "VOICEVOX", "home": "https://github.com/VOICEVOX/voicevox"},
